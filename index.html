@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crypto Markets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Crypto Markets — Fetch (.then & async/await)</h1>
+  <div class="controls">
+    <input id="searchInput" type="text" placeholder="Search by name, symbol or id" />
+    <button id="searchBtn">Search</button>
+    <button id="resetBtn">Reset</button>
+
+    <div class="sort-controls">
+      <button id="sortMarketCapBtn">Sort by Market Cap ↓</button>
+      <button id="sortPercentBtn">Sort by 24h % ↓</button>
+      <button id="fetchThenBtn">Fetch using .then</button>
+      <button id="fetchAsyncBtn" class="primary">Fetch using async/await</button>
+    </div>
+  </div>
+
+  <div id="status" class="note">Data source: CoinGecko public API. Showing top 10 by market cap.</div>
+
+  <div class="table-container">
+    <table id="cryptoTable">
+      <thead>
+        <tr>
+          <th>Coin</th>
+          <th>Symbol</th>
+          <th class="right">Price (USD)</th>
+          <th class="right">24h %</th>
+          <th class="right">Market Cap</th>
+          <th class="right">Total Volume</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
